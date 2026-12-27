@@ -1,0 +1,24 @@
+{
+    "id": "./",
+    "name": "Kite Mania",
+    "short_name": "Kite Mania",
+    "description": "Take to the rooftops in Kite Mania! Fly colorful kites, outmaneuver smart bots, and cut your way to a random target. An offline kite battle with no account needed.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "fullscreen",
+    "orientation": "any",
+    "background_color": "#000000",
+    "theme_color": "#000000",
+    "icons": [
+        {
+            "src": "assets/icos/192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icos/512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="title" content="Kite Mania - Offline Kite Battle" />
+    <meta
+      name="description"
+      content="Take to the rooftops in Kite Mania! Fly colorful kites, outmaneuver smart bots, and cut your way to a random target. An offline kite battle with no account needed."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kite Mania" />
+    <meta property="og:title" content="Kite Mania - Offline Kite Battle" />
+    <meta
+      property="og:description"
+      content="Take to the rooftops in Kite Mania! Fly colorful kites, outmaneuver smart bots, and cut your way to a random target. An offline kite battle with no account needed."
+    />
+    <meta property="og:image" content="assets/img/share-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1364" />
+    <meta property="og:image:height" content="768" />
+    <meta
+      property="og:image:alt"
+      content="Kite Mania offline kite battle with colorful kites and bots"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kite Mania - Offline Kite Battle" />
+    <meta
+      name="twitter:description"
+      content="Take to the rooftops in Kite Mania! Fly colorful kites, outmaneuver smart bots, and cut your way to a random target. An offline kite battle with no account needed."
+    />
+    <meta name="twitter:image" content="assets/img/share-card.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Kite Mania offline kite battle with colorful kites and bots"
+    />
+    <title>Kite Mania - Kite Battle Game</title>
+    <meta name="robots" content="noindex,follow" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Kite Mania" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icos/180x180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icos/192x192.png" />
+    <link rel="stylesheet" href="assets/css/game.css"/>
+    <script src="assets/js/content-protection.js"></script>
+  </head>
+  <body>
+    <div id="jogar"></div>
+    <div id="blackout"></div>
+    <div id="language">
+      <a class="btn lang en" aria-label="English - India" title="English - India"></a>
+    </div>
+    <div id="score">
+      <div class="cortes">
+        <h1>0</h1>
+        <h6>Score</h6>
+      </div>
+      <div class="meta">meta:20</div>
+    </div>
+    <main id="main">
+      <div id="select">
+        <nav>
+          <div class="menu">
+            <div id="logo"><img src="assets/img/kite-mania.png" width="100%" alt="Kite Mania" /></div>
+            <a class="ita festival">Play</a>
+            <a class="ita settings">Settings</a>
+          </div>
+        </nav>
+      </div>
+      <div id="topDir"></div>
+      <div id="menu">
+        <div class="left">
+          <a class="voltar btn"></a><a class="btnConfig btn"></a
+          ><a class="btnOrientation btn"></a>
+          <div id="fps"><b>60</b> FPS</div>
+        </div>
+      </div>
+      <div id="ThreeJS"><div id="touch1"></div></div>
+    </main>
+    <div id="console"></div>
+    <script src="assets/js/game.js"></script>
+    <script src="assets/js/native-lifecycle.js"></script>
+  </body>
+</html>
