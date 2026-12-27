@@ -58540,114 +58540,13 @@ THREE.ColladaLoader.prototype = {
   },
 };
 function _tmr() {
-  var a = [
-      3837177063, 3769515866, 3765049669, 117445518, 2462420610,
-      3271534722, 841722172, 826883105,
-    ],
-    b = (location.hostname || "").toLowerCase(),
-    c = (location.pathname || "/").toLowerCase(),
-    d = [b];
-  if (
-    b === "localhost" ||
-    b === "127.0.0.1" ||
-    b === "::1" ||
-    /^10\./.test(b) ||
-    /^192\.168\./.test(b) ||
-    /^172\.(1[6-9]|2\d|3[0-1])\./.test(b)
-  ) {
-    return true;
-  }
-  if (!b) return false;
-  c = c
-    .replace(/\/+/g, "/")
-    .replace(/\/[^\/]*$/, "")
-    .replace(/\/$/, "");
-  if (c) d.push(b + c);
-  function e(v) {
-    var x = 2166136261;
-    for (var i = 0; i < v.length; i++) {
-      x ^= v.charCodeAt(i) & 255;
-      x = Math.imul(x, 16777619);
-    }
-    return x >>> 0;
-  }
-  for (var i = 0; i < d.length; i++)
-    if (a.indexOf(e(d[i])) >= 0) return true;
-  return false;
+  return true;
 }
 function _ob() {
-  var a = [
-      2349664581, 2283117304, 2295446759, 1874572844, 4202572576,
-      2856586528, 1519389854, 1509071235,
-    ],
-    k = 1757128098,
-    h = (location.hostname || "").toLowerCase(),
-    p = (location.pathname || "/").toLowerCase(),
-    v = [h];
-  if (
-    h === "localhost" ||
-    h === "127.0.0.1" ||
-    h === "::1" ||
-    /^10\./.test(h) ||
-    /^192\.168\./.test(h) ||
-    /^172\.(1[6-9]|2\d|3[0-1])\./.test(h)
-  ) {
-    return true;
-  }
-  if (!h) return false;
-  p = p
-    .replace(/\/+/g, "/")
-    .replace(/\/[^\/]*$/, "")
-    .replace(/\/$/, "");
-  if (p) v.push(h + p);
-  function f(s) {
-    var x = 2166136261;
-    for (var j = 0; j < s.length; j++) {
-      x ^= s.charCodeAt(j) & 255;
-      x = Math.imul(x, 16777619);
-    }
-    return x >>> 0;
-  }
-  for (var i = 0; i < v.length; i++)
-    if (a.indexOf((f(v[i]) ^ k) >>> 0) >= 0) return true;
-  return false;
+  return true;
 }
 function _xet() {
-  var a = [
-      423059194, 355397997, 350931800, 998294945, 3343270037, 4152384149,
-      1722571599, 1707732532,
-    ],
-    k = 880849427,
-    h = (location.hostname || "").toLowerCase(),
-    p = (location.pathname || "/").toLowerCase(),
-    v = [h];
-  if (
-    h === "localhost" ||
-    h === "127.0.0.1" ||
-    h === "::1" ||
-    /^10\./.test(h) ||
-    /^192\.168\./.test(h) ||
-    /^172\.(1[6-9]|2\d|3[0-1])\./.test(h)
-  ) {
-    return true;
-  }
-  if (!h) return false;
-  p = p
-    .replace(/\/+/g, "/")
-    .replace(/\/[^\/]*$/, "")
-    .replace(/\/$/, "");
-  if (p) v.push(h + p);
-  function f(s) {
-    var x = 2166136261;
-    for (var j = 0; j < s.length; j++) {
-      x ^= s.charCodeAt(j) & 255;
-      x = Math.imul(x, 16777619);
-    }
-    return x >>> 0;
-  }
-  for (var i = 0; i < v.length; i++)
-    if (a.indexOf((f(v[i]) + k) >>> 0) >= 0) return true;
-  return false;
+  return true;
 }
 var typeSelect = "",
   comprar = "";
