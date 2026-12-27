@@ -1,4 +1,4 @@
-var CACHE_NAME = "kite-game-shell-v9";
+var CACHE_NAME = "kite-game-shell-v10";
 var CORE_FILES = [
   "./",
   "./index.html",
